@@ -62,7 +62,7 @@
 # スニペット機能
 - [参考](https://note.nkmk.me/atom-add-snippets/)
 - よく入力するコードとかを，特定文字列入力してタブ押したら，全部入力してくれるやつらしい
-- [snippet補完候補の定義一覧](Snippet.md)にユーザ向けの定義の説明記載
+- [snippet補完候補の定義一覧](Snippet)にユーザ向けの定義の説明記載
 - snippets/dash-snippet.scon に補完内容定義
   - 1段階目: 説明 （補完時のポップアップ画面の右側に表示）
   - prefix: 補完のトリガーとなる文字列

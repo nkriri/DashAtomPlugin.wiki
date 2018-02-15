@@ -1,8 +1,8 @@
 # 関連ページ
 - Top・機能説明ページ（このページ）
-- [導入方法](Installation.md)
-- [snippet補完候補の一覧](Snippet.md)
-- [開発ガイド・設定ファイル場所](Develop.md)
+- [導入方法](Installation)
+- [snippet補完候補の一覧](Snippet)
+- [開発ガイド・設定ファイル場所](Develop)
 - [既知のバグ・改善案](issues)
     - バグ見つけたときはこのページに書き込んで下さい
     - 改善案もwelcome
@@ -48,7 +48,7 @@
 | ![snippet_bind_1](snippet_bind_1.PNG) | Enter押下→ | ![snippet_bind_2](snippet_bind_2.PNG) | Tab押下→ | ![snippet_bind_3](snippet_bind_3.PNG)|
 
 - Dashのよく入力するコード補完
-  - [snippet補完候補の一覧](Snippet.md)
+  - [snippet補完候補の一覧](Snippet)
   - 補完ウィンドウ消えてしまったらCtrl+Space押下
   - properties（ネームサーバ・lookupを利用したエージェント検索用ファクトから構成
     - create (author)

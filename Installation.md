@@ -9,3 +9,4 @@ language-dash
 ```
 The package to highlight and code completion for DASH agent
 ```
+5. 補完でバグったらCtrl-F5押下
