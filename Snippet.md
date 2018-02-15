@@ -2,7 +2,7 @@
 ## Dashのスニペット（頻出ソース補完）機能
 - Atomのスニペット（よく書くコードの補完）機能
 
-| | | |
+|トリガー文字列入力|Enter|補完|
 |---|---|---|---|
 | ![snippet_startup_1](snippet_startup_1.PNG) | → |![snippet_startup_2](snippet_startup_2.PNG) |
 
