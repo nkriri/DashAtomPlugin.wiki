@@ -10,10 +10,11 @@
 ## ソース色付け（ハイライト）機能
 -Dashファイルの文法に従っている（はず）
 
-| | | |
-|---|---|---|
-|![dash_atom_code_non_highlight](dash_atom_code_non_highlight.PNG)|→ |![dash_atom_code_highlight](dash_atom_code_highlight.PNG) |
-
+| | |
+|---|---|
+|プラグイン適用前|![dash_atom_code_non_highlight](dash_atom_code_non_highlight.PNG)|
+|  | ↓ |
+| プラグイン適用後 | ![dash_atom_code_highlight](dash_atom_code_highlight.PNG) |
 
 ## Dashのソースコード補完
 - 3文字入力した際の一致する補完候補の提案
@@ -23,7 +24,7 @@
 - 選択した補完候補の仕様とマニュアルページへのリンクの表示(下のMore...の部分をクリック)
 
 - 補完ウィンドウ消えてしまったらCtrl+Space押下
-- バグが発生する場合あり．詳細は[ページ最下部参照](Home#%E6%97%A2%E7%9F%A5%E3%81%AE%E3%83%90%E3%82%B0)を参照して下さい．
+- バグが発生する場合あり．詳細は[ページ最下部参照](Home#%E6%97%A2%E7%9F%A5%E3%81%AE%E3%83%90%E3%82%B0)を参照
 - 補完後のTabキーによる効率的な変数・引数の入力
 
 | | |
@@ -38,7 +39,7 @@
 | | |
 |---|---|
 |トリガー文字列入力|![snippet_startup_1](snippet_startup_1.PNG)|
-| Enter押下 | ↓  |
+|  | ↓ Enter押下 |
 | 補完 | ![snippet_startup_2](snippet_startup_2.PNG)|
 
 - タブキーで補完したコードの引数のカーソル移動
@@ -48,7 +49,7 @@
 | | |
 |---|---|
 |トリガー文字列入力|![snippet_bind_1](snippet_bind_1.PNG)|
-|  | ↓Enter押下  |
+|  | ↓ Enter押下  |
 | 1つ目の引数にカーソル | ![snippet_bind_2](snippet_bind_2.PNG)|
 |  | ↓ Tab押下 |
 | 2つ目の引数にカーソル | ![snippet_bind_3](snippet_bind_3.PNG)|
@@ -100,7 +101,7 @@
 |---|---|
 |一部入力|![bug1_1](bug1_1.PNG)|
 |  | ↓ Enterで保管しようとすると・・・  |
-|保管されない！|![bug1_0](bug1_0.PNG)|
+|補完されない！|![bug1_0](bug1_0.PNG)|
 |  | ↓ Ctrl-Space押下で再度トライ  |
 |一部入力|![bug1_1](bug1_1.PNG)|
 |  | ↓ 白太字になっている"look"まで削る  |

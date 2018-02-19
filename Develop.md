@@ -1,10 +1,11 @@
-# 開発や修正に当たってのガイド
+# 開発や修正にあたってのガイド
 - [参考ページ](https://note.nkmk.me/atom-add-snippets/)
 - [参考２](http://blog.takuji31.jp/entry/hatenaac2016)
 - 開発してコード変更したら，Ctrl+Shift+F5でウィンドウリセットすると，変更したコードを反映
 
-# ハイライト機能
 
+
+# ハイライト機能
 ## ハイライト対象設定ファイル
 - 場所： \grammars\dash.cson
 - fileTypes
