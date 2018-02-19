@@ -3,6 +3,7 @@
 - [導入方法](Installation)
 - [snippet補完候補の一覧](Snippet)
 - [開発ガイド・設定ファイル場所](Develop)
+- [pluginカスタマイズ用開発環境の導入](DevelopSetup)
 - [既知のバグ・改善案](https://github.com/nkriri/DashAtomPlugin/issues)
 
 # プラグインの機能
