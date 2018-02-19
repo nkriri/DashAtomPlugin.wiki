@@ -3,9 +3,7 @@
 - [導入方法](Installation)
 - [snippet補完候補の一覧](Snippet)
 - [開発ガイド・設定ファイル場所](Develop)
-- [既知のバグ・改善案](issues)
-    - バグ見つけたときはこのページに書き込んで下さい
-    - 改善案もwelcome
+- [既知のバグ・改善案](https://github.com/nkriri/DashAtomPlugin/issues)
 
 # プラグインの機能
 ## ソース色付け（ハイライト）機能
@@ -22,30 +20,38 @@
   - エージェントの基本要素・クラス（agentとかknowledgeとかpropertyとか）
   - 予約済定数（\__INIT_Iとか__broadcastとか）
 - 選択した補完候補の仕様とマニュアルページへのリンクの表示(下のMore...の部分をクリック)
-- 補完後のTabキーによる効率的な変数・引数の入力
+
 - 補完ウィンドウ消えてしまったらCtrl+Space押下
-- バグが発生する場合あり．詳細はページ最下部参照
+- バグが発生する場合あり．詳細は[ページ最下部参照](https://github.com/nkriri/DashAtomPlugin/wiki#%E6%97%A2%E7%9F%A5%E3%81%AE%E3%83%90%E3%82%B0)
+- 補完後のTabキーによる効率的な変数・引数の入力
 
-| | | |
-|---|---|---|
-|![dash_atom_completion_1](dash_atom_completion_1.PNG) | → | ![dash_atom_completion_2](dash_atom_completion_2.PNG)|
-
+| | |
+|---|---|
+|一部入力|![dash_atom_completion_1](dash_atom_completion_1.PNG) |
+| Enter押下 | ↓  （More...をクリックした場合，マニュアルのページにジャンプ） |
+| アクション補完 | ![dash_atom_completion_2](dash_atom_completion_2.PNG)|
 
 ## Dashのスニペット（頻出ソース補完）機能
 - Atomのスニペット（よく書くコードの補完）機能
 
-| | | |
-|---|---|---|---|
-| ![snippet_startup_1](snippet_startup_1.PNG) | → |![snippet_startup_2](snippet_startup_2.PNG) |
+| | |
+|---|---|
+|トリガー文字列入力|![snippet_startup_1](snippet_startup_1.PNG)|
+| Enter押下 | ↓  |
+| 補完 | ![snippet_startup_2](snippet_startup_2.PNG)|
 
 - タブキーで補完したコードの引数のカーソル移動
   - カーソル移動した状態でそのまま引数内容を入力できる
   - 超便利！
 
+| | |
+|---|---|
+|トリガー文字列入力|![snippet_bind_1](snippet_bind_1.PNG)|
+|  | ↓Enter押下  |
+| 補完 | ![snippet_bind_2](snippet_bind_2.PNG)|
+|  | ↓ Tab押下 |
+| 補完 | ![snippet_bind_3](snippet_bind_3.PNG)|
 
-| トリガー文字列入力 | | 補完 | | カーソルが次の引数に移動 |
-|---|---|---|---|---|
-| ![snippet_bind_1](snippet_bind_1.PNG) | Enter押下→ | ![snippet_bind_2](snippet_bind_2.PNG) | Tab押下→ | ![snippet_bind_3](snippet_bind_3.PNG)|
 
 - Dashのよく入力するコード補完
   - [snippet補完候補の一覧](Snippet)
@@ -74,9 +80,13 @@
 
 - ルールやルールセット，アクションなどで関係ない部分を折りたたみで非表示に
 
-| | | |
-|---|---|---|
-|![dash_atom_fold_1](dash_atom_fold_1.PNG) | → | ![dash_atom_fold_2](dash_atom_fold_2.PNG)|
+
+| | |
+|---|---|
+|折りたたみ前|![dash_atom_fold_1](dash_atom_fold_1.PNG)|
+|  | ↓ Ctrl-k, Ctrl-3を連続で押下  |
+| ルール(3階層目)折りたたみ | ![dash_atom_fold_2](dash_atom_fold_2.PNG)|
+
 
 ## 既知のバグ
 - 3文字より多く入力すると補完候補に表示されていても補完されない
